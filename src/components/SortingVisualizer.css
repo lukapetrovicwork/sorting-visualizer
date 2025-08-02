@@ -1,0 +1,106 @@
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap; /* 🔁 allows wrapping on smaller screens */
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.controls select,
+.controls button {
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  padding: 8px 16px;
+  margin: 0 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* Violet gradient buttons */
+.controls button {
+  background: linear-gradient(135deg, #6C63FF, #5843EA);
+  color: white;
+}
+
+.controls button:hover {
+  background: linear-gradient(135deg, #5843EA, #6C63FF);
+}
+
+.controls select {
+  background: #1F1F28;
+  color: #E0E0E8;
+}
+
+.bars {
+  display: flex;
+  align-items: flex-end;
+  height: 500px;
+  background: #1F1F28;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #3A3A46;
+  margin: 20px auto;
+
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto; /* ✅ horizontal scroll for small screens */
+}
+
+.bar {
+  background-color: #6C63FF;
+  margin: 0 1px;
+  transition: height 0.1s ease-in-out, background-color 0.1s ease;
+}
+
+.slider-container input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 150px;
+  height: 8px;
+  border-radius: 4px;
+  background: linear-gradient(135deg, #6C63FF, #5843EA);
+  outline: none;
+  transition: background 0.3s ease;
+  cursor: pointer;
+}
+
+.slider-container {
+  margin-top: 10px;
+  color: #a0a0a8;
+  font-size: 0.9rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Slider Thumb */
+.slider-container input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 20px;
+  width: 20px;
+  background-color: #6C63FF;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.slider-container input[type="range"]::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  background-color: #6C63FF;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  cursor: pointer;
+}
