@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sorting-visualizer/static/css/main.7721e147.css",
+    "main.js": "/sorting-visualizer/static/js/main.f6fd1d1a.js",
+    "index.html": "/sorting-visualizer/index.html",
+    "main.7721e147.css.map": "/sorting-visualizer/static/css/main.7721e147.css.map",
+    "main.f6fd1d1a.js.map": "/sorting-visualizer/static/js/main.f6fd1d1a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7721e147.css",
+    "static/js/main.f6fd1d1a.js"
+  ]
+}
